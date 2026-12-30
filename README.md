@@ -1,2 +1,7 @@
-# muse-referral-code
-Muse referral code ESQK3N — join at muse.ai/join, enter in Settings within 48 hours, and we both get 1 billion tokens.
+# Muse Referral Code: ESQK3N
+
+Sign up for Muse at https://muse.ai/join
+
+Then add referral / invite code **ESQK3N** in Settings within 48 hours.
+
+Reward: we both get 1 billion tokens.
